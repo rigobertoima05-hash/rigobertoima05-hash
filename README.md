@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, welcome to my GitHub! 👋
 
-<!--
-**rigobertoima05-hash/rigobertoima05-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I use this space to share my projects, experiments, and what I'm learning. Thanks for stopping by.
 
-Here are some ideas to get you started:
+## Featured work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Portfolio](https://github.com/rigobertoima05-hash/portfolio)** — my portfolio project.
+
+## About
+
+I'm building out this profile to make it easier to explore my work. More projects and details will be added here over time.
+
+<!-- Personalize this README with a short bio, the technologies you use, and links to your best projects or contact details. -->
