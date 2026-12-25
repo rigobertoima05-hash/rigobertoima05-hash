@@ -4,7 +4,8 @@ I use this space to share my projects, experiments, and what I'm learning. Thank
 
 ## Featured work
 
-- **[Portfolio](https://github.com/rigobertoima05-hash/portfolio)** — my portfolio project.
+- **[Portfolio website](https://dark-theme-ccc5b7.netlify.app/)** — view my portfolio.
+- [Portfolio repository](https://github.com/rigobertoima05-hash/portfolio)
 
 ## About
 
